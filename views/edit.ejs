@@ -1,0 +1,20 @@
+<%- include("partials/header") %>
+
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h3 class="mb-3 fw-semibold">Edit Post</h3>
+    <form action="/edit/<%= index %>" method="POST">
+      <div class="mb-3">
+        <label class="form-label">Title</label>
+        <input type="text" name="postTitle" class="form-control" value="<%= post.title %>" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Content</label>
+        <textarea name="postBody" class="form-control" rows="6" required><%= post.content %></textarea>
+      </div>
+      <button type="submit" class="btn btn-success">Update</button>
+    </form>
+  </div>
+</div>
+
+<%- include("partials/footer") %>
